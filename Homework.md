@@ -1,10 +1,8 @@
-## Homework
-
 In All of the following code examples the variable dlool will be of type Dlool. In the README you can read how to create a Dlool object.
 
-### Get Homework
+## Get Homework
 
-#### Get Paged Homework for a class
+### Get Paged Homework for a class
 
 Using `dlool.homework.getPagedHomework` you can get paged homework for a class. The function takes an object as an argument with the following properties:
 
@@ -53,7 +51,7 @@ dlool.homework
 
 ---
 
-#### Get All Homework for a class
+### Get All Homework for a class
 
 ** For performance reasons it is recommended to use `dlool.homework.getPagedHomework` instead of `dlool.homework.getAllHomework` **
 Using `dlool.homework.getAllHomework` you can get all homework for a class. The function takes an object as an argument with the following properties:
