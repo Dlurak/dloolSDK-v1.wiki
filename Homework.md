@@ -4,7 +4,16 @@ In All of the following code examples the variable dlool will be of type Dlool. 
 
 ### Get Paged Homework for a class
 
-Using `dlool.homework.getPagedHomework` you can get paged homework for a class. The function takes an object as an argument with the following properties:
+```js
+dlool.homework.getPaged({
+    class: '1a',
+    school: 'Hogwarts',
+    page: 1,
+    limit: 1
+});
+```
+
+Using `dlool.homework.getPaged` you can get paged homework for a class. The function takes an object as an argument with the following properties:
 
 | Property | Type   | Description                                                                               |
 | -------- | ------ | ----------------------------------------------------------------------------------------- |
@@ -40,7 +49,7 @@ When the page or limit is smaller than 1 a `Error` will be thrown.
 
 ```js
 dlool.homework
-    .getPagedHomework({
+    .getPaged({
         class: "1a",
         school: "Hogwarts",
         page: 1,
@@ -53,8 +62,8 @@ dlool.homework
 
 ### Get All Homework for a class
 
-** For performance reasons it is recommended to use `dlool.homework.getPagedHomework` instead of `dlool.homework.getAllHomework` **
-Using `dlool.homework.getAllHomework` you can get all homework for a class. The function takes an object as an argument with the following properties:
+** For performance reasons it is recommended to use `dlool.homework.getPaged` instead of `dlool.homework.getAll` **
+Using `dlool.homework.getAll` you can get all homework for a class. The function takes an object as an argument with the following properties:
 
 | Property | Type   | Description                                                                               |
 | -------- | ------ | ----------------------------------------------------------------------------------------- |
@@ -86,7 +95,7 @@ In case that the school or class doesn't exist a `SchoolError` or `ClassError` w
 
 ```js
 dlool.homework
-    .getAllHomework({
+    .getAll({
         class: "1a",
         school: "Hogwarts",
     })
